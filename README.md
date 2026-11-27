@@ -6,7 +6,7 @@ My projects include web applications, tools for business workflows, and Python a
 
 ## Neuma - thesis project
 
-An Android musical ear-training prototype developed as my final project in Computer Engineering at Universidad Nacional de Mar del Plata. The current prototype includes a musical Simon game, a touch piano with sampled notes, and local session history, built with Kotlin and Jetpack Compose.
+An Android musical ear-training platform developed as my final project in Software Engineering at Universidad Nacional de Mar del Plata. The current proyect is built with Kotlin and Jetpack Compose.
 
 The project is in development. Its source repository is currently private.
 
