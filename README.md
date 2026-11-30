@@ -6,13 +6,20 @@ My projects include web applications, tools for business workflows, and Python a
 
 ## Experience
 
-### PIGSP ? Current developer and contributor
+### PIGSP — Current developer and contributor
 
 Develop and maintain Atlantis's platform for managing entrepreneurial projects, from applications and evaluation through incubation and graduation. My work includes application workflows, historical data import tools, role-based access, regression testing, and production incident diagnosis, building on an existing team project.
 
 **Stack:** PHP, Laravel 11, Livewire 3, MySQL, Tailwind CSS, Pest.
 
-[Project case study and my contributions](https://github.com/SaladinoJC/PIGSP-Portfolio) ? Application source repository is private.
+[Project case study and my contributions](https://github.com/SaladinoJC/PIGSP-Portfolio) · Application source repository is private.
+
+## Explore the projects
+
+- **Production experience:** [PIGSP case study](https://github.com/SaladinoJC/PIGSP-Portfolio).
+- **Web applications:** [Kanban board screenshots](https://github.com/SaladinoJC/kanban-palacio#preview) and [RouteMapper map preview](https://github.com/SaladinoJC/Landmarks#preview).
+- **Automation:** [Example Excel input and generated PDFs](https://github.com/SaladinoJC/Generador_catalogo_palacio#sample-output).
+- **Android thesis:** [Neuma development screenshots](https://github.com/SaladinoJC/Neuma-Thesis#preview).
 
 ## Selected projects
 
