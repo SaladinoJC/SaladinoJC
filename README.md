@@ -4,6 +4,16 @@ Software developer based in Mar del Plata, Argentina, finishing my university st
 
 My projects include web applications, tools for business workflows, and Python automation. I work across frontend, backend, and relational databases.
 
+## Experience
+
+### PIGSP ? Current developer and contributor
+
+Develop and maintain Atlantis's platform for managing entrepreneurial projects, from applications and evaluation through incubation and graduation. My work includes application workflows, historical data import tools, role-based access, regression testing, and production incident diagnosis, building on an existing team project.
+
+**Stack:** PHP, Laravel 11, Livewire 3, MySQL, Tailwind CSS, Pest.
+
+[Project case study and my contributions](https://github.com/SaladinoJC/PIGSP-Portfolio) ? Application source repository is private.
+
 ## Selected projects
 
 | Project | What it does | Technologies |
@@ -19,7 +29,7 @@ My projects include web applications, tools for business workflows, and Python a
 ## Technical focus
 
 - **Web development:** React, TypeScript, Next.js, Node.js, Express.
-- **Backend and data:** Java, Spring Boot, Python, PostgreSQL, SQLite.
+- **Backend and data:** PHP, Laravel, Java, Spring Boot, Python, MySQL, PostgreSQL, SQLite.
 - **Automation:** Excel-to-PDF workflows, image processing, and command-line tools.
 
 ## Contact
